@@ -1,6 +1,6 @@
 # Hi, I'm Zineb Azili 👋
 
-**M&A Associate · ESCP Business School**
+**M&A  · ESCP Business School**
 
 I work on sell-side M&A and corporate finance: deal analysis, valuation, financial modelling and investor materials. I also build tools that take the repetitive work out of dealmaking.
 
